@@ -21,7 +21,7 @@
 * Passionate about research, hackathons, open-source, and rapid prototyping
   
 *  Currently deep-diving into Deep Learning, Neural Networks, and efficient ML systems
- 
+  
 ---
 
 ##  Tech Stack
