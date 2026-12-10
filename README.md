@@ -8,7 +8,7 @@
   <img src="https://readme-typing-svg.herokuapp.com/?lines=Machine+Learning+Enthusiast;Shipping+ideas+into+reality;Delivering+robust+solutions;Hackathon+Winner;Always+Learning&center=true&width=500&height=45">
 </p>
  
----
+--- 
 
 ##  About Me
 
