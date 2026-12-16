@@ -40,15 +40,15 @@
 
 ### Machine Learning   
 
-YOLO • MediaPipe • OpenCV • RAG  • Scikit-learn • Deep Learning
-
+YOLO • MediaPipe • OpenCV • RAG  • Scikit-learn • Deep Learning 
+ 
 
 ---
 
 ## 🌟 Highlight Projects
 
 *  Autonomous Drone Vision System — Real-time object detection using YOLO & OpenCV for identifying safe landing spots
-*  RAG Knowledge System — Retrieval augmented pipeline for intelligent Q&A
+*  RAG Knowledge System — Retrieval augmented pipeline for intelligent Q&A 
 *  CureBetter —  Real-time facial analysis system using Mediapipe for automated pain detection to support healthcare monitoring 
 *  Course Recommender — Semantic NLP recommendation system leveraging transformer embeddings for personalized learning 
 *  Microscopy System — Computer vision system for live plankton detection using YOLOv8 and embedded hardware
@@ -75,7 +75,7 @@ YOLO • MediaPipe • OpenCV • RAG  • Scikit-learn • Deep Learning
 ---
 
 ##  Current Focus
-
+ 
 *  Advanced ML systems & model optimization
 *  Building scalable AI applications
 *  Deep learning and practical deployment
