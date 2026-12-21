@@ -20,7 +20,7 @@ jobs:
         with:
           options: user=japmanyakaur&theme=dark&hide_border=true&ring=22D3EE&fire=22D3EE&currStreakLabel=22D3EE&sideLabels=22D3EE&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E&disable_animations=true&starting_year=2024
           path: profile/streak.svg
-          token: ${{ secrets.STREAK_STATS_TOKEN }}
+          token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Commit streak stats
         run: |
